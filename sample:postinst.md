@@ -1,4 +1,4 @@
-`
+```
 #!/bin/sh
 #
 # Copyright (c) 2009 The Chromium Authors. All rights reserved.
@@ -468,4 +468,4 @@ fi
 
 # Run the cron job immediately to perform repository configuration.
 nohup sh /etc/cron.daily/google-chrome > /dev/null 2>&1 &
-`
+```
