@@ -1,3 +1,9 @@
 Welcome to the rose-apt-get wiki!
 
-https://launchpad.net/~oleh-g-zymnytskiy/+archive/ubuntu/rose
+Current experimental package is available at:
+
+```
+sudo add-apt-repository ppa:liaoch/rose
+sudo apt-get update
+sudo apt-get install rose
+```
