@@ -1,6 +1,11 @@
 Welcome to the rose-apt-get wiki!
 
-Current experimental package is available at:
+# New Package for Ubuntu 18
+
+Instructions at: 
+* https://github.com/rose-compiler/rose/wiki/Install-Using-apt-get
+
+# Old experimental package for Ubuntu 16
 
 ```
 sudo add-apt-repository ppa:liaoch/rose
