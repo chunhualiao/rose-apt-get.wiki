@@ -1,0 +1,126 @@
+dpkg-query -L rose-tools  &> tools.txt
+
+<pre>
+  1 /.
+  2 /usr
+  3 /usr/bin
+  4 /usr/rose
+  5 /usr/rose/bin
+  6 /usr/rose/bin/ArrayProcessor
+  7 /usr/rose/bin/KeepGoingTranslator
+  8 /usr/rose/bin/astCopyReplTest
+  9 /usr/rose/bin/astRewriteExample1
+ 10 /usr/rose/bin/autoPar
+ 11 /usr/rose/bin/autoTuning
+ 12 /usr/rose/bin/codeInstrumentor
+ 13 /usr/rose/bin/compassEmptyMain
+ 14 /usr/rose/bin/compassMain
+ 15 /usr/rose/bin/compassVerifier
+ 16 /usr/rose/bin/defaultTranslator
+ 17 /usr/rose/bin/dotGenerator
+ 18 /usr/rose/bin/dotGeneratorWholeASTGraph
+ 19 /usr/rose/bin/extractMPISkeleton
+ 20 /usr/rose/bin/generateSignatures
+ 21 /usr/rose/bin/identityTranslator
+ 22 /usr/rose/bin/mangledNameDumper
+ 23 /usr/rose/bin/measureTool
+ 24 /usr/rose/bin/moveDeclarationToInnermostScope
+ 25 /usr/rose/bin/pdfGenerator
+ 26 /usr/rose/bin/preprocessingInfoDumper
+ 27 /usr/rose/bin/qualifiedNameDumper
+ 28 /usr/rose/bin/rajaChecker
+ 29 /usr/rose/bin/roseupcc
+ 30 /usr/rose/bin/sampleCompassSubset
+ 31 /usr/rose/bin/summarizeSignatures
+ 32 /usr/rose/bin/typeforge
+ 33 /usr/rose/include
+ 34 /usr/rose/include/AuxiliaryInfoPrerequisite.h
+ 35 /usr/rose/include/ProjectPrerequisite.h
+ 36 /usr/rose/include/SourceDefUsePrerequisite.h
+ 37 /usr/rose/include/Typeforge
+ 38 /usr/rose/include/Typeforge/Analysis.hpp
+ 39 /usr/rose/include/Typeforge/CastStats.hpp
+ 40 /usr/rose/include/Typeforge/CommandLineOptions.hpp
+ 41 /usr/rose/include/Typeforge/CommandList.hpp
+ 42 /usr/rose/include/Typeforge/CppStdUtilities.hpp
+ 43 /usr/rose/include/Typeforge/OpNet
+ 44 /usr/rose/include/Typeforge/OpNet/CollapseRules.hpp
+ 45 /usr/rose/include/Typeforge/OpNet/OperandData.hpp
+ 46 /usr/rose/include/Typeforge/OpNet/OperandNetwork.hpp
+ 47 /usr/rose/include/Typeforge/OpNet/TypeChain.hpp
+ 48 /usr/rose/include/Typeforge/OpNet/commons.hpp
+...
+ 56 /usr/rose/include/compass.h
+ 57 /usr/rose/include/instantiate_prerequisites.h
+ 58 /usr/rose/include/prerequisites.h
+ 59 /usr/rose/include/uthash.h
+ 60 /usr/rose/lib
+ 61 /usr/rose/lib/libCompass.la
+ 62 /usr/rose/lib/libCompass.so.0.0.0
+ 63 /usr/rose/lib/libCompassCheckers.la
+ 64 /usr/rose/lib/libCompassCheckers.so.0.0.0
+ 65 /usr/rose/lib/libCompassVerifierCheckers.la
+ 66 /usr/rose/lib/libCompassVerifierCheckers.so.0.0.0
+ 67 /usr/rose/lib/libSampleCompassSubsetCheckers.la
+ 68 /usr/rose/lib/libSampleCompassSubsetCheckers.so.0.0.0
+ 69 /usr/rose/lib/libTypeforge-cast.la
+ 70 /usr/rose/lib/libTypeforge-cast.so.0.0.0
+ 71 /usr/rose/lib/libTypeforge-opnet.la
+ 72 /usr/rose/lib/libTypeforge-opnet.so.0.0.0
+ 73 /usr/rose/lib/libTypeforge-transform.la
+ 74 /usr/rose/lib/libTypeforge-transform.so.0.0.0
+ 75 /usr/rose/lib/libTypeforge-utils.la
+ 76 /usr/rose/lib/libTypeforge-utils.so.0.0.0
+ 77 /usr/rose/lib/libTypeforge.la
+ 78 /usr/rose/lib/libTypeforge.so.0.0.0
+ 79 /usr/rose/lib/libautoTuning.a
+ 80 /usr/share
+ 81 /usr/share/doc
+ 82 /usr/share/doc/rose-tools
+ 83 /usr/share/doc/rose-tools/changelog.Debian.gz
+ 84 /usr/bin/ArrayProcessor
+ 85 /usr/bin/KeepGoingTranslator
+ 86 /usr/bin/astCopyReplTest
+ 87 /usr/bin/astRewriteExample1
+ 88 /usr/bin/autoPar
+ 89 /usr/bin/autoTuning
+ 90 /usr/bin/codeInstrumentor
+ 91 /usr/bin/compassEmptyMain
+ 92 /usr/bin/compassMain
+ 93 /usr/bin/compassVerifier
+ 94 /usr/bin/defaultTranslator
+ 95 /usr/bin/dotGenerator
+ 96 /usr/bin/dotGeneratorWholeASTGraph
+ 97 /usr/bin/extractMPISkeleton
+ 98 /usr/bin/generateSignatures
+ 99 /usr/bin/identityTranslator
+100 /usr/bin/mangledNameDumper
+101 /usr/bin/measureTool
+102 /usr/bin/moveDeclarationToInnermostScope
+103 /usr/bin/pdfGenerator
+104 /usr/bin/preprocessingInfoDumper
+105 /usr/bin/qualifiedNameDumper
+106 /usr/bin/rajaChecker
+107 /usr/bin/roseupcc
+108 /usr/bin/sampleCompassSubset
+109 /usr/bin/summarizeSignatures
+110 /usr/bin/typeforge
+111 /usr/rose/lib/libCompass.so
+112 /usr/rose/lib/libCompass.so.0
+113 /usr/rose/lib/libCompassCheckers.so
+114 /usr/rose/lib/libCompassCheckers.so.0
+115 /usr/rose/lib/libCompassVerifierCheckers.so
+116 /usr/rose/lib/libCompassVerifierCheckers.so.0
+117 /usr/rose/lib/libSampleCompassSubsetCheckers.so
+118 /usr/rose/lib/libSampleCompassSubsetCheckers.so.0
+119 /usr/rose/lib/libTypeforge-cast.so
+120 /usr/rose/lib/libTypeforge-cast.so.0
+121 /usr/rose/lib/libTypeforge-opnet.so
+122 /usr/rose/lib/libTypeforge-opnet.so.0
+123 /usr/rose/lib/libTypeforge-transform.so
+124 /usr/rose/lib/libTypeforge-transform.so.0
+125 /usr/rose/lib/libTypeforge-utils.so
+126 /usr/rose/lib/libTypeforge-utils.so.0
+127 /usr/rose/lib/libTypeforge.so
+128 /usr/rose/lib/libTypeforge.so.0
+</pre>
