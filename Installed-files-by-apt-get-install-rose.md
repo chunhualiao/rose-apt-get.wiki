@@ -1,0 +1,157 @@
+dpkg-query -L rose &> rose.files.txt
+```
+   1 /.
+   2 /etc
+   3 /etc/ld.so.conf.d
+   4 /etc/ld.so.conf.d/10-rose.conf
+   5 /usr
+   6 /usr/bin
+   7 /usr/rose
+   8 /usr/rose/bin
+   9 /usr/rose/bin/rose-c++
+  10 /usr/rose/bin/rose-cc
+  11 /usr/rose/bin/rose-compiler
+  12 /usr/rose/bin/rose-config
+  13 /usr/rose/bin/runRoseUtil
+  14 /usr/rose/include
+  15 /usr/rose/include/DLX
+  16 /usr/rose/include/DLX/Core
+  17 /usr/rose/include/DLX/Core/clauses.hpp
+  18 /usr/rose/include/DLX/Core/compiler.hpp
+  19 /usr/rose/include/DLX/Core/constructs.hpp
+  20 /usr/rose/include/DLX/Core/directives.hpp
+  21 /usr/rose/include/DLX/Core/frontend.hpp
+  22 /usr/rose/include/DLX/Core/parser.hpp
+  23 /usr/rose/include/edg
+  24 /usr/rose/include/edg/g++-7_HEADERS
+  25 /usr/rose/include/edg/g++-7_HEADERS/ammintrin.h
+  26 /usr/rose/include/edg/g++-7_HEADERS/avxintrin.h
+  27 /usr/rose/include/edg/g++-7_HEADERS/bupc_extensions.h
+  28 /usr/rose/include/edg/g++-7_HEADERS/emmintrin.h
+  29 /usr/rose/include/edg/g++-7_HEADERS/hdrs
+  30 /usr/rose/include/edg/g++-7_HEADERS/hdrs/sys
+  31 /usr/rose/include/edg/g++-7_HEADERS/hdrs/sys/cdefs.h
+  32 /usr/rose/include/edg/g++-7_HEADERS/hdrs2
+  33 /usr/rose/include/edg/g++-7_HEADERS/hdrs2/bits
+  34 /usr/rose/include/edg/g++-7_HEADERS/hdrs2/bits/c++config.h
+  35 /usr/rose/include/edg/g++-7_HEADERS/hdrs2/ext
+  36 /usr/rose/include/edg/g++-7_HEADERS/hdrs7
+  37 /usr/rose/include/edg/g++-7_HEADERS/hdrs7/asm
+  38 /usr/rose/include/edg/g++-7_HEADERS/hdrs7/bits
+  39 /usr/rose/include/edg/g++-7_HEADERS/hdrs7/bits/types
+  40 /usr/rose/include/edg/g++-7_HEADERS/hdrs7/c++
+  41 /usr/rose/include/edg/g++-7_HEADERS/hdrs7/c++/7
+  42 /usr/rose/include/edg/g++-7_HEADERS/hdrs7/c++/7/bits
+  43 /usr/rose/include/edg/g++-7_HEADERS/hdrs7/c++/7/bits/c++config.h
+  44 /usr/rose/include/edg/g++-7_HEADERS/hdrs7/c++/7/ext
+  45 /usr/rose/include/edg/g++-7_HEADERS/hdrs7/gnu
+  46 /usr/rose/include/edg/g++-7_HEADERS/hdrs7/hwloc
+  47 /usr/rose/include/edg/g++-7_HEADERS/hdrs7/hwloc/autogen
+...
+ 100 /usr/rose/include/edg/gcc-7_HEADERS/xmmintrin.h
+ 101 /usr/rose/include/jni_x10SourceCodePosition.h
+ 102 /usr/rose/include/jni_x10_token.h
+ 103 /usr/rose/include/jni_x10_utils.h
+ 104 /usr/rose/include/jserver.h
+ 105 /usr/rose/include/rose
+ 106 /usr/rose/include/rose/ASTFragmentCollectorTraversalImpl.h
+ 107 /usr/rose/include/rose/AST_FILE_IO.h
+ 108 /usr/rose/include/rose/ASTtools.hh
+ 109 /usr/rose/include/rose/AbstractLocation.h
+ 110 /usr/rose/include/rose/AnalysisDebuggingUtils.h
+ 111 /usr/rose/include/rose/AnalysisInterface.h
+ 112 /usr/rose/include/rose/AnnotCollect.h
+ 113 /usr/rose/include/rose/AnnotDescriptors.h
+ 114 /usr/rose/include/rose/AnnotExpr.h
+ 115 /usr/rose/include/rose/AnnotIO.h
+ 116 /usr/rose/include/rose/AnnotStmt.h
+ 117 /usr/rose/include/rose/ArrayAnnot.h
+ 118 /usr/rose/include/rose/ArrayInterface.h
+ 119 /usr/rose/include/rose/ArrayRewrite.h
+ 120 /usr/rose/include/rose/AsmFunctionIndex.h
+ 121 /usr/rose/include/rose/AsmUnparser.h
+ 122 /usr/rose/include/rose/AsmUnparser_compat.h
+ 123 /usr/rose/include/rose/Assembler.h
+ 124 /usr/rose/include/rose/AssemblerX86.h
+ 125 /usr/rose/include/rose/AssemblerX86Init.h
+ 126 /usr/rose/include/rose/AstAnnotator.h
+ 127 /usr/rose/include/rose/AstAttributeDOT.h
+ 128 /usr/rose/include/rose/AstAttributeMechanism.h
+ 129 /usr/rose/include/rose/AstClearVisitFlags.h
+ 130 /usr/rose/include/rose/AstCombinedProcessing.h
+ 131 /usr/rose/include/rose/AstCombinedProcessingImpl.h
+ 132 /usr/rose/include/rose/AstCombinedSimpleProcessing.h
+ 133 /usr/rose/include/rose/AstConsistencyTests.h
+ 134 /usr/rose/include/rose/AstDOTGeneration.h
+ 135 /usr/rose/include/rose/AstDOTGenerationImpl.C
+ 136 /usr/rose/include/rose/AstDiagnostics.h
+ 137 /usr/rose/include/rose/AstFixParentTraversal.h
+ 138 /usr/rose/include/rose/AstFixup.h
+...
+
+ 882 /usr/rose/include/rose/virtualBinCFG.h
+ 883 /usr/rose/include/rose/virtualCFG.h
+ 884 /usr/rose/include/rose/walrus.h
+ 885 /usr/rose/include/rose/wholeAST.h
+ 886 /usr/rose/include/rose/wholeAST_API.h
+ 887 /usr/rose/include/rose/x86InstructionProperties.h
+ 888 /usr/rose/include/x10.h
+ 889 /usr/rose/include/x10Parser.h
+ 890 /usr/rose/include/x10SourceCodePosition.h
+ 891 /usr/rose/include/x10_support.h
+ 892 /usr/rose/include/x10_token.h
+ 893 /usr/rose/lib
+ 894 /usr/rose/lib/antlr-3.5.2-complete.jar
+ 895 /usr/rose/lib/libDLX-Core.la
+ 896 /usr/rose/lib/libDLX-Core.so.0.0.0
+ 897 /usr/rose/lib/libhpdf-2.1.0.so
+ 898 /usr/rose/lib/libhpdf.a
+ 899 /usr/rose/lib/libhpdf.la
+ 900 /usr/rose/lib/librose.la
+ 901 /usr/rose/lib/librose.so.0.0.0
+ 902 /usr/rose/lib/librosehpct.la
+ 903 /usr/rose/lib/librosehpct.so.0.0.0
+ 904 /usr/rose/lib/libxomp.a
+ 905 /usr/rose/lib/libxomp.la
+ 906 /usr/rose/lib/rose-config.cfg
+ 907 /usr/share
+ 908 /usr/share/doc
+ 909 /usr/share/doc/rose
+ 910 /usr/share/doc/rose/changelog.Debian.gz
+ 911 /usr/bin/rose-c++
+ 912 /usr/bin/rose-cc
+ 913 /usr/bin/rose-compiler
+ 914 /usr/bin/rose-config
+ 915 /usr/bin/runRoseUtil
+ 916 /usr/rose/include/edg/g++-7_HEADERS/hdrs2/bits/atomic_word.h
+
+1628 /usr/rose/include/edg/gcc-7_HEADERS/hdrs4/sys/ttydefaults.h
+1629 /usr/rose/include/edg/gcc-7_HEADERS/hdrs4/sys/types.h
+1630 /usr/rose/include/edg/gcc-7_HEADERS/hdrs4/sys/ucontext.h
+1631 /usr/rose/include/edg/gcc-7_HEADERS/hdrs4/sys/uio.h
+1632 /usr/rose/include/edg/gcc-7_HEADERS/hdrs4/sys/un.h
+1633 /usr/rose/include/edg/gcc-7_HEADERS/hdrs4/sys/unistd.h
+1634 /usr/rose/include/edg/gcc-7_HEADERS/hdrs4/sys/user.h
+1635 /usr/rose/include/edg/gcc-7_HEADERS/hdrs4/sys/ustat.h
+1636 /usr/rose/include/edg/gcc-7_HEADERS/hdrs4/sys/utsname.h
+1637 /usr/rose/include/edg/gcc-7_HEADERS/hdrs4/sys/vfs.h
+1638 /usr/rose/include/edg/gcc-7_HEADERS/hdrs4/sys/vlimit.h
+1639 /usr/rose/include/edg/gcc-7_HEADERS/hdrs4/sys/vm86.h
+1640 /usr/rose/include/edg/gcc-7_HEADERS/hdrs4/sys/vt.h
+1641 /usr/rose/include/edg/gcc-7_HEADERS/hdrs4/sys/vtimes.h
+1642 /usr/rose/include/edg/gcc-7_HEADERS/hdrs4/sys/wait.h
+1643 /usr/rose/include/edg/gcc-7_HEADERS/hdrs4/sys/xattr.h
+1644 /usr/rose/include/rose/midend/astMatching/AstMatching.h
+1645 /usr/rose/include/rose/midend/astMatching/AstTerm.h
+1646 /usr/rose/include/rose/midend/astMatching/MatchOperation.h
+1647 /usr/rose/include/rose/midend/astMatching/RoseAst.h
+1648 /usr/rose/include/rose/midend/astMatching/matcherparser.h
+1649 /usr/rose/include/rose/midend/astMatching/matcherparser_decls.h
+1650 /usr/rose/lib/libDLX-Core.so
+1651 /usr/rose/lib/libDLX-Core.so.0
+1652 /usr/rose/lib/libhpdf.so
+1653 /usr/rose/lib/librose.so
+1654 /usr/rose/lib/librose.so.0
+1655 /usr/rose/lib/librosehpct.so
+1656 /usr/rose/lib/librosehpct.so.0
+```
